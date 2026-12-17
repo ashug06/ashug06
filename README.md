@@ -78,7 +78,7 @@ Hacktoberfest 2024 Level 4 (7+ PRs). Publicity Head, KashiYatra 2025: 35+ member
 
 ## GitHub activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashug06&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashug06&show_icons=true&theme=radical&commits_year=2026)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashug06&layout=compact&theme=radical)
 
 ---
