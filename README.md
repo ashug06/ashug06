@@ -1,72 +1,90 @@
-# Hi, I’m Ashutosh Goyal 👋
+# Hi, I'm Ashutosh Goyal
 
-Final-year undergraduate at **IIT (BHU), Varanasi**, focused on building **scalable backend systems**, **cloud-native applications**, and **low-latency architectures**.
+**B.Tech, Pharmaceutical Engineering, IIT (BHU) Varanasi** (CGPA 8.62). I build applied AI systems, evaluation tasks, and the data workflows behind them.
 
-- 🔭 Currently building a **Multi-Tenant SaaS Platform** with strict organization-level isolation  
-- 💻 **Backend & Infra:** Golang & Java services, REST/GraphQL APIs, Dockerized deployments, CI/CD pipelines  
-- 🏆 **Competitive Programming:** LeetCode Knight (Top 4.75%) | CodeChef 4★ | Codeforces Specialist  
-- 💼 **Experience:** Software Developer Intern @ Numac Healthcare Pvt. Ltd.  
-- ⚡ Fun fact: Implemented **Korf’s IDA\*** to make my Rubik’s Cube solver ~25% faster  
-
----
-
-## 🧠 Technical Stack
-
-### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Backend & Full Stack
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### Databases, DevOps & Cloud
-![PostgreSQL](https://img.shields.io/badge/Postgres-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+- **Now:** Data Analyst & Automation at **IQVIA India**. SAS, SQL, and Power BI for client reporting, with the RPA team.
+- **AI evaluation:** AI Engineer at **Caudal AI**. Benchmark tasks, behavioral tests, reference solutions, and model rollouts.
+- **Product:** Software Developer at **Numac Healthcare**. Pharmaceutical website plus field visit, order, and territory workflows.
+- **Competitive programming:** LeetCode Knight (Top 4.75%, 1905) · Codeforces Expert (1685) · CodeChef 4-star (Global Rank 28 / 27,000+)
 
 ---
 
-## 🚀 Featured Projects
+## Experience
 
-| Project | Highlights | Tech |
-|-------|------------|------|
-| **Multi-Tenant Project Management System** | SaaS platform with **100% tenant isolation**, GraphQL APIs, Apollo optimistic updates, and PostgreSQL-backed workflows | Django, GraphQL, React, PostgreSQL, Docker |
-| **Full-Stack Food Delivery System (Golang)** | End-to-end delivery platform with **ACID-safe order workflows**, secure REST APIs, and Dockerized backend services | Golang, PostgreSQL, Docker |
-| **Order Management System** | High-concurrency backend with **PostgreSQL row-level locking**, structured logging, and CI/CD using GitHub Actions | Golang, PostgreSQL, Docker |
-| **Real-Time Whiteboard App** | Collaborative whiteboard with **Socket.IO**, JWT authentication, persistent sessions, and real-time synchronization | React, Express, MongoDB, WebSockets |
-| **Property Price Prediction System** | End-to-end ML pipeline with **feature engineering**, Random Forest & XGBoost models achieving **0.90 accuracy** | Python, Scikit-learn, XGBoost |
-| **Duplicate Question Pair Detection** | NLP-based similarity detection using **NLTK**, fuzzy metrics, and RandomForest achieving **78.5% accuracy** | Python, NLP, Machine Learning |
-| **Rubik’s Cube Solver** | Optimized 3×3 solver using **BFS/DFS and Korf’s IDA\*** with ~25% efficiency improvement | C++, Algorithms, OOP |
+### Data Analyst & Automation · IQVIA India
+*Aug 2026 – Present*
+
+- Work with the RPA team on automation projects, extracting, cleaning, and refining client data for reporting workflows.
+- Use SAS and SQL to query datasets, validate records, and prepare accurate inputs for automated client reporting.
+- Build Power BI dashboards and BI reports for refined client data, operational metrics, and actionable insights.
+
+### AI Engineer, Benchmarking & Evaluation · Caudal AI
+*Dec 2025 – Jul 2026 · Remote*
+
+- Built reproducible AI benchmark tasks from real software: Linux environment, documentation, behavioral tests, reference solution, and an independent verifier.
+- Wrote clear, self-contained instructions and tests that checked inputs, outputs, and public program behavior.
+- Evaluated tasks across model rollouts and revised them from results and reviewer feedback so they stayed fair and difficult for frontier models.
+
+### Software Developer · Numac Healthcare Pvt. Ltd.
+*May 2025 – Jul 2026*
+
+- Built a responsive 26-product pharmaceutical website with dynamic pages, search, filters, pagination, and enquiry forms.
+- Developed React, Tailwind, and Supabase workflows for GPS visit logging, daily reports, and order tracking.
+- Implemented manager dashboards, employee workflows, and territory heatmaps for field-team activity monitoring.
 
 ---
 
-## 📊 Competitive Programming
+## Featured projects
 
-| Platform | Rating | Notes |
-|--------|--------|------|
-| **LeetCode** | 1905 (Knight) | Top 4.75% globally |
-| **CodeChef** | 4★ (1850) | Global Rank 28 |
-| **Codeforces** | 1485 | Specialist |
-| **Meta Hacker Cup** | Round 2 | Rank 1486 / 25,000+ |
+Ordered for the roles hiring now: applied AI and agents first, then cloud and model work, then backends a reviewer can open and run.
+
+| Project | What it shows | Tech |
+| --- | --- | --- |
+| **Adaptive Multi-Agent RAG System** | Stateful multi-agent workflow for query decomposition, retrieval, and answer generation, with semantic routing across a vector store, Wikipedia, and Arxiv | Python, LangGraph, AstraDB, HuggingFace, Groq, Llama-3 |
+| **Enterprise Cloud Generative AI Workflows** | Serverless generation on AWS, Llama-2 through Bedrock, and Falcon-40B served on SageMaker | AWS Bedrock, SageMaker, Lambda, S3, Llama-2 |
+| **[Payment collection agent](https://github.com/ashug06/Payment-collection-agent)** | Conversational agent that looks up an account, verifies the caller, and takes a card payment. Offline eval harness checks the behavior without a network | Python |
+| **LLM Fine-Tuning & Optimization** | Domain adaptation of Llama-3-8B-Instruct, with instruction data, early stopping, and memory-efficient training | Python, Lamini, Llama-3, PEFT, QLoRA |
+| **High-Frequency Trading Exchange Engine** | Real-time market streaming, a Redis matching path targeting 10,000 orders/sec and sub-5 ms latency, and settlement queues targeting 50,000 requests | TypeScript, Express, Redis, WebSockets, Docker |
+| **[Decision Engine API](https://github.com/ashug06/Decision_engine_system)** | Configurable eligibility rules, safe condition evaluation, idempotent decisions, and an audit log. Covered by pytest | Python, FastAPI, SQLModel |
+| **[Multi-Tenant Project Management System](https://github.com/ashug06/Project-Management-System)** | Org-scoped GraphQL API, Apollo cache updates, and PostgreSQL workflows in Docker. Tenants are isolated in one database by organization | Django, GraphQL, React, PostgreSQL, Docker |
+| **[Safety incident dashboard](https://github.com/ashug06/near-miss-safety-dashboard-fullstack)** | Filterable incident register, compliance view, and on-device questions over the dataset | Next.js, TypeScript, Tailwind |
 
 ---
 
-## 📈 GitHub Activity
+## Technical stack
+
+**Languages:** Python, TypeScript, JavaScript, Java, C++, SQL, SAS
+
+**AI:** LangChain, LangGraph, RAG, HuggingFace, PEFT, QLoRA, Llama-3
+
+**Application:** React, Next.js, Node.js, Express, Django, Spring Boot, FastAPI, Pydantic
+
+**Cloud & data:** AWS (Bedrock, SageMaker, Lambda, S3), Docker, GitHub Actions, PostgreSQL, MongoDB, Cassandra (AstraDB), Redis, Prisma, Power BI
+
+---
+
+## Competitive programming
+
+| Platform | Result |
+| --- | --- |
+| **LeetCode** | Knight, rating 1905, top 4.75% |
+| **Codeforces** | Expert, max 1685 |
+| **CodeChef** | 4-star, Global Rank 28 / 27,000+ |
+| **Meta Hacker Cup 2025** | Round 2, rank 1,486 / 25,000+ |
+
+Hacktoberfest 2024 Level 4 (7+ PRs). Publicity Head, KashiYatra 2025: 35+ members, 550+ colleges, Rs. 20L+ in sponsorships.
+
+---
+
+## GitHub activity
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashug06&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashug06&layout=compact&theme=radical)
 
 ---
 
-## 📫 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/ashutosh-goyal-b8a2ab28b/)
-- 📧 [Email](mailto:ashutoshgoyal963@gmail.com)
-- 💻 [GitHub](https://github.com/ashug06)
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/ashutosh-goyal-b8a2ab28b/)
+- [ashutoshgoyal963@gmail.com](mailto:ashutoshgoyal963@gmail.com)
+- [GitHub](https://github.com/ashug06)
